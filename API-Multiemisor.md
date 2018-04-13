@@ -11,7 +11,7 @@ csd_model = Facturama::Models::Csd.new({
                     PrivateKeyPassword:"12345678a"
                    })
 
-                facturama.csds.create(csd_model)
+facturama.csds.create(csd_model)
 
 ```
 Eliminar CSD 
