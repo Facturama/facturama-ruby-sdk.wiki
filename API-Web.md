@@ -1,5 +1,5 @@
-## CFDI 3.3
-Creacion de CFDI 3.3
+## CFDI 
+Creacion de CFDI 
 ```cs
 cfdi = {
                     "Serie": "R",
